@@ -1,0 +1,419 @@
+* Host iana.org:80 was resolved.
+* IPv6: 2001:500:88:200::8
+* IPv4: 192.0.43.8
+*   Trying [2001:500:88:200::8]:80...
+* Immediate connect fail for 2001:500:88:200::8: A rede está fora de alcance
+*   Trying 192.0.43.8:80...
+* Established connection to iana.org (192.0.43.8 port 80) from 192.168.244.129 port 55866 
+* using HTTP/1.x
+=> Send header, 72 bytes (0x48)
+0000: GET / HTTP/1.1
+0010: Host: iana.org
+0020: User-Agent: curl/8.18.0
+0039: Accept: */*
+0046: 
+* Request completely sent off
+<= Recv header, 32 bytes (0x20)
+0000: HTTP/1.1 301 Moved Permanently
+<= Recv header, 37 bytes (0x25)
+0000: Date: Tue, 01 Dec 2026 02:04:28 GMT
+<= Recv header, 16 bytes (0x10)
+0000: Server: Apache
+<= Recv header, 33 bytes (0x21)
+0000: Location: https://www.iana.org/
+<= Recv header, 31 bytes (0x1f)
+0000: Cache-Control: max-age=345600
+<= Recv header, 40 bytes (0x28)
+0000: Expires: Sat, 05 Dec 2026 02:04:28 GMT
+<= Recv header, 21 bytes (0x15)
+0000: Content-Length: 229
+<= Recv header, 45 bytes (0x2d)
+0000: Content-Type: text/html; charset=iso-8859-1
+* Ignoring the response-body
+* setting size while ignoring
+<= Recv header, 2 bytes (0x2)
+0000: 
+* Connection #0 to host iana.org:80 left intact
+* Issue another request to this URL: 'https://www.iana.org/'
+* Host www.iana.org:443 was resolved.
+* IPv6: 2606:4700::6812:18e8, 2606:4700::6812:19e8
+* IPv4: 104.18.25.232, 104.18.24.232
+*   Trying [2606:4700::6812:18e8]:443...
+* Immediate connect fail for 2606:4700::6812:18e8: A rede está fora de alcance
+*   Trying 104.18.25.232:443...
+* ALPN: curl offers h2,http/1.1
+=> Send SSL data, 5 bytes (0x5)
+0000: .....
+* TLSv1.3 (OUT), TLS handshake, Client hello (1):
+=> Send SSL data, 1567 bytes (0x61f)
+0000: ........j"s.......u*c...?A...~.....q.G K.x.j;.u..@..m?......7..F
+0040: }.......<.......,.0.........+./...$.(.k.#.'.g.....9.....3.....=.
+0080: <.5./..................www.iana.org.............................
+00c0: ........h2.http/1.1.........1.....6.4...........................
+0100: ..........................+........-.....3.........Ayc..h...dY/.
+0140: 4R.`1..0..M.sjc.15...BC.l;E.F..{.r. .?Z3....v.UZ..3;u..[E....T.D
+0180: ..]...rv.K.0.'..p..Ew..5...JhK..8..<...........2.ZE......5.$..,V
+01c0: .0....*`.Z.k..eB....q.._.I...o...w.... QJ.Y...U....4.......4(...
+0200: B.Q......q.{...R.).."...Y.....*).gyAa.....]..* s.N"UK....Z......
+0240: ..#.7...s..o...5...8.l.bcyI.!......8Lw..hC .j..B..Y.D.m......(..
+0280: .:...a.K.W..&.Q..g@.....y#...B.........i.Qe...MH.0.T.W...qy.e}(.
+02c0: ...U.@..'.4.HK....EIi......G.F..;7..J..P..r...O.=zV.-'...(..]...
+0300: ....CM..Pmi...,......z.yaJ..2.W....l................+o.'...G.5}.
+0340: ..V.~H..*+..Q4.....}..YU....}.v..d.n...G#C....`.J.$.K....ce..M..
+0380: ........;EQ....n......].9.4..uEJ.rH.@.V...h...WJ...,.....].E=|J.
+03c0: ....ki/5,....Z~:4....UHW"..'&....G...x.ws..9v..}...{..}...3..a.8
+0400: .Iw&h}B...^..V<|.fh....6".o.(8h2]...$..3E....4,.WG.(}4%.i.[...a.
+0440: ..4C.c...\..D_7.'.`.G..B?\.s...hD8.ZY.....j.....z.Y.........3>a.
+0480: ....cA.\..Cv.L.t.K..q..i....z#..].........QHb...33F.[>..j.b.....
+04c0: .d.e...P......<.+.3I..XL...._.l..PP..Oq..>........3..R...q."*...
+0500: 1ZlM.h.<..1....1DJ..@qH..-......(.t.`.U.]..N....g.#.U ..Z.....K[
+0540: g.....*q..H...N.A"}..d.+..'...^;.f.d..y?."..3..s..bN...c. *w}...
+0580: .ty...!.Z.!........F.d.z.BC..].lX&W!u..b..E!T...xs...=x......|>.
+05c0: z.....I[..1.......6.'...,....9MG....s......zBr...7... ..c...<w..
+0600: ........./..i.....hf.1.........
+* SSL Trust Anchors:
+*   CAfile: /etc/ssl/certs/ca-certificates.crt
+*   CApath: /etc/ssl/certs
+<= Recv SSL data, 5 bytes (0x5)
+0000: .....
+* TLSv1.3 (IN), TLS handshake, Server hello (2):
+<= Recv SSL data, 1210 bytes (0x4ba)
+0000: ........4..Et..B.:.V<......E...@...W.. K.x.j;.u..@..m?......7..F
+0040: }..........n.3.d...`.....4....O.....rQ..#)..*.>.f..z{.4. ....?|.
+0080: ..,i4^.B...@zA.G.&.....7.8.OF.......v.Bp}4.<mp..{.....6R......C.
+00c0: ..".....#=,....w...^G2<..|...c.R.!Jbj....K.^:&..D..X..;w(K......
+0100: .\..,..`..+...0=KZ......_....>.6.......l)6..W.M..=J.....^....E..
+0140: ...2.a#.....!_3s....`.......r.>H..J..K.Y=D..LD-.......-.k.#.....
+0180: ...z+)j..k.@.."L.Q........r...k&.E.H..~}.-.Y..u..9..^....=.;hl..
+01c0: .;. o....3..iy..R..DFc...:DP.i{......e.Q....rm8U9.O.......D....9
+0200: ...s..(...:.k.>qr..v.ep...dA\.....)..my.K0}.D....m8`]..~2,.<....
+0240: ..<?/P...oT...2T.A.Z...K.ql'..w.I.P..o..S.m.....7G..9.i8.).2ks..
+0280: LI...J"v...m&.a.~o8.~..Lu..Y..R..c!.M.......3.S.<po.Q...M.......
+02c0: ..T.fY......co.[^..GHW)..iG]..........#......3p;.....4.{..zN&0{$
+0300: V..m...x/}....6ht..y...1H...;..$N....$.. .Wh..hv.. P..3.........
+0340: ...... *......y4A....I..O.....e..Q&%lM]..{..w.:|.c.9-....].D+.KP
+0380: ....r.Q..{.e.3s..z.XB...h@.N.i.q`N.Z#(.F.........8.lH.)@..2B.n..
+03c0: ..u..]=..<...%.c...#..{..P...+#T..NjN..=..R......_]iK..B.@..W.<.
+0400: .N.v.y..5u...5....Y..y.?..vC.G..KLdiJ.Y...S.._....I?~rXyCB.I..o.
+0440: 2:g.n..m.....'.m..(.;..v.U......v... .kR..CaJ\-......J......yv.'
+0480: }..5......NqS.......*...:....;....t.....Z...{.Y.5....+....
+<= Recv SSL data, 5 bytes (0x5)
+0000: .....
+* TLSv1.3 (IN), TLS change cipher, Change cipher spec (1):
+<= Recv SSL data, 1 bytes (0x1)
+0000: .
+<= Recv SSL data, 5 bytes (0x5)
+0000: ....X
+<= Recv SSL data, 1 bytes (0x1)
+0000: .
+* TLSv1.3 (IN), TLS handshake, Encrypted Extensions (8):
+<= Recv SSL data, 19 bytes (0x13)
+0000: .................h2
+* TLSv1.3 (IN), TLS handshake, Certificate (11):
+<= Recv SSL data, 2482 bytes (0x9b2)
+0000: ..........z0..v0..........T&`D...*.T.{.;..0...*.H.=...0;1.0...U.
+0040: ...US1.0...U....Google Trust Services1.0...U....WE10...261019214
+0080: 956Z..270117224954Z0.1.0...U....www.iana.org0Y0...*.H.=....*.H.=
+00c0: ....B..T......Q+C.....-55.P..h).y...+D........B^.....5Y...z.j.,.
+0100: 55`.w.....$0.. 0...U...........0...U.%..0...+.......0...U.......
+0140: 0.0...U........!..!.B$bI.K*.y.iE20...U.#..0....w.5g......{..y{..
+0180: .805..+........)0'0%..+.....0...http://i.pki.goog/we1.crt0...U..
+01c0: ..0...www.iana.org0...U. ..0.0...g.....06..U.../0-0+.).'.%http:/
+0200: /c.pki.goog/we1/IYuOPT2CgYE.crl0.....+.....y............v...h,..
+0240: .EiP.......2..L.....RJ..Y.....V[v/.....G0E.!.........H5.oC.....+
+0280: ..vPf.c.Z--... k..C+.t..........i.mki...........~...G...j.....z.
+02c0: .F.....>%..N..H.......V[xv......(..n...G0E. ........2l$.......q`
+0300: .P...h.......!.....g.z o.....e8.to..$IE........0...*.H.=....H.0E
+0340: . 4!..b..`.......j..#......T.z.$...!..Rn.A...]l...dG.Q..1...s1J(
+0380: .vu.$.....0...0..%..........w.,"Jv.].....0...*.H.=...0G1.0...U..
+03c0: ..US1"0 ..U....Google Trust Services LLC1.0...U....GTS Root R40.
+0400: ..231213090000Z..290220140000Z0;1.0...U....US1.0...U....Google T
+0440: rust Services1.0...U....WE10Y0...*.H.=....*.H.=....B..o.:.gWGL!.
+0480: .@.G].XG.@.\....7..|..K.................Y.,&...&%....V...0..0...
+04c0: U...........0...U.%..0...+.........+.......0...U.......0.......0
+0500: ...U.......w.5g......{..y{...80...U.#..0....L..t.I6.....>.j....0
+0540: 4..+........(0&0$..+.....0...http://i.pki.goog/r4.crt0+..U...$0"
+0580: 0 ......http://c.pki.goog/r/r4.crl0...U. ..0.0...g.....0...*.H.=
+05c0: ....h.0e.1....Q..C..u......@Az&....2-=....#H.R.>dy....,.nU..0&..
+0600: h.b...~....D~.LI..l.b4...~:..P.....}s..RAM..V....~0..z0..b......
+0640: ...0.3.C.....I=..0...*.H........0W1.0...U....BE1.0...U....Global
+0680: Sign nv-sa1.0...U....Root CA1.0...U....GlobalSign Root CA0...231
+06c0: 115034321Z..280128000042Z0G1.0...U....US1"0 ..U....Google Trust 
+0700: Services LLC1.0...U....GTS Root R40v0...*.H.=....+...".b...ts.h.
+0740: `.C.5..0{KI...a...F.k.a.5.@.s...0Z.<..|.@v;...G.*...js..r9.)....
+0780: _^X.e...e......s..j/.........0..0...U...........0...U.%..0...+..
+07c0: .......+.......0...U.......0....0...U.......L..t.I6.....>.j....0
+0800: ...U.#..0...`{f.E....P/}..4....K06..+........*0(0&..+.....0...ht
+0840: tp://i.pki.goog/gsr1.crt0-..U...&0$0". ....http://c.pki.goog/r/g
+0880: sr1.crl0...U. ..0.0...g.....0...*.H..............B........?c....
+08c0: .hH.9"s...N-.1......6...y.....j.{.}.t..e.h*,,.B..q...-.k..n.}V.#
+0900: XX.%...G... ........U.yu5,1[?e....B.....^.....-G...c~....k......
+0940: .gX......I.P[?:.%....\.yW.6...&.........>..n..<..8.A..^S.>. W...
+0980: ?H......j#....?/....n..F...g.3&...K..6.&;[........
+* TLSv1.3 (IN), TLS handshake, CERT verify (15):
+<= Recv SSL data, 78 bytes (0x4e)
+0000: ...J...F0D. 6...k.....X.........}.Q.o..o.]8.. 9. Q.!...,.i....+.
+0040: ..Mh....Waz...
+* TLSv1.3 (IN), TLS handshake, Finished (20):
+<= Recv SSL data, 52 bytes (0x34)
+0000: ...0.....f......_......*..W..S.|..\.)..M..9l_.o._m.r
+=> Send SSL data, 5 bytes (0x5)
+0000: .....
+* TLSv1.3 (OUT), TLS change cipher, Change cipher spec (1):
+=> Send SSL data, 1 bytes (0x1)
+0000: .
+=> Send SSL data, 5 bytes (0x5)
+0000: ....E
+=> Send SSL data, 1 bytes (0x1)
+0000: .
+* TLSv1.3 (OUT), TLS handshake, Finished (20):
+=> Send SSL data, 52 bytes (0x34)
+0000: ...0.........X..i.7..~3.K..g ..Hh..B.....!%..3....va
+* SSL connection using TLSv1.3 / TLS_AES_256_GCM_SHA384 / X25519MLKEM768 / id-ecPublicKey
+* ALPN: server accepted h2
+* Server certificate:
+*   subject: CN=www.iana.org
+*   start date: Oct 19 21:49:56 2026 GMT
+*   expire date: Jan 17 22:49:54 2027 GMT
+*   issuer: C=US; O=Google Trust Services; CN=WE1
+*   Certificate level 0: Public key type EC/prime256v1 (256/128 Bits/secBits), signed using ecdsa-with-SHA256
+*   Certificate level 1: Public key type EC/prime256v1 (256/128 Bits/secBits), signed using ecdsa-with-SHA384
+*   Certificate level 2: Public key type EC/secp384r1 (384/192 Bits/secBits), signed using ecdsa-with-SHA384
+*   subjectAltName: "www.iana.org" matches cert's "www.iana.org"
+* SSL certificate verified via OpenSSL.
+* Established connection to www.iana.org (104.18.25.232 port 443) from 192.168.244.129 port 57640 
+* using HTTP/2
+* [HTTP/2] [1] OPENED stream for https://www.iana.org/
+* [HTTP/2] [1] [:method: GET]
+* [HTTP/2] [1] [:scheme: https]
+* [HTTP/2] [1] [:authority: www.iana.org]
+* [HTTP/2] [1] [:path: /]
+* [HTTP/2] [1] [user-agent: curl/8.18.0]
+* [HTTP/2] [1] [accept: */*]
+=> Send SSL data, 5 bytes (0x5)
+0000: ....w
+=> Send SSL data, 1 bytes (0x1)
+0000: .
+=> Send header, 74 bytes (0x4a)
+0000: GET / HTTP/2
+000e: Host: www.iana.org
+0022: User-Agent: curl/8.18.0
+003b: Accept: */*
+0048: 
+* Request completely sent off
+=> Send SSL data, 5 bytes (0x5)
+0000: ....+
+=> Send SSL data, 1 bytes (0x1)
+0000: .
+<= Recv SSL data, 5 bytes (0x5)
+0000: .....
+<= Recv SSL data, 1 bytes (0x1)
+0000: .
+* TLSv1.3 (IN), TLS handshake, Newsession Ticket (4):
+<= Recv SSL data, 230 bytes (0xe6)
+0000: ....... v.......M..ac.A..2..L.7..8...m.n..A../V...m#.Zy...w.....
+0040: ...3.T....*H......>....]..I.V.B.}..K...(.....|.x.....t2...7$.q..
+0080: (..3.....}.Rt8Q..|...n.o.a....kcj.......5.'.U....M.../F..$%..n.p
+00c0: .[)..0&....Jq...2.D2...A$.K1......**..
+* TLSv1.3 (IN), TLS handshake, Newsession Ticket (4):
+<= Recv SSL data, 230 bytes (0xe6)
+0000: ....... +.......M..ac.A..2..L.7..n.."..xz..`.q%..aJ..N...c......
+0040: ..USJ...W.^.....|.......b...Jx.|.....4....EN.'.(.w..hq....c.....
+0080: ...|.$L....-a.. ...V..b.6..=b,......f.......Y.g3vfQ?.I..........
+00c0: H}@|..)....=....R....*_..=.7.l....**..
+<= Recv SSL data, 5 bytes (0x5)
+0000: ....9
+<= Recv SSL data, 1 bytes (0x1)
+0000: .
+=> Send SSL data, 5 bytes (0x5)
+0000: .....
+=> Send SSL data, 1 bytes (0x1)
+0000: .
+<= Recv SSL data, 5 bytes (0x5)
+0000: .....
+<= Recv SSL data, 1 bytes (0x1)
+0000: .
+<= Recv SSL data, 5 bytes (0x5)
+0000: .....
+<= Recv SSL data, 1 bytes (0x1)
+0000: .
+<= Recv header, 13 bytes (0xd)
+0000: HTTP/2 200 
+<= Recv header, 37 bytes (0x25)
+0000: date: Tue, 01 Dec 2026 02:04:28 GMT
+<= Recv header, 40 bytes (0x28)
+0000: content-type: text/html; charset=UTF-8
+<= Recv header, 20 bytes (0x14)
+0000: server: cloudflare
+<= Recv header, 33 bytes (0x21)
+0000: x-content-type-options: nosniff
+<= Recv header, 33 bytes (0x21)
+0000: x-content-type-options: nosniff
+<= Recv header, 46 bytes (0x2e)
+0000: last-modified: Mon, 30 Nov 2026 23:45:26 GMT
+<= Recv header, 23 bytes (0x17)
+0000: x-frame-options: DENY
+<= Recv header, 30 bytes (0x1e)
+0000: referrer-policy: same-origin
+<= Recv header, 41 bytes (0x29)
+0000: cross-origin-opener-policy: same-origin
+<= Recv header, 37 bytes (0x25)
+0000: cache-control: public, max-age=3600
+<= Recv header, 40 bytes (0x28)
+0000: expires: Tue, 01 Dec 2026 02:23:34 GMT
+<= Recv header, 23 bytes (0x17)
+0000: vary: Accept-Encoding
+<= Recv header, 548 bytes (0x224)
+0000: content-security-policy: upgrade-insecure-requests; default-src 
+0040: 'self' https://*.iana.org; script-src 'self' 'unsafe-inline' 'un
+0080: safe-eval' https://www.google.com https://cse.google.com https:/
+00c0: /clients1.google.com; style-src 'self' 'unsafe-inline' https://w
+0100: ww.google.com; child-src 'self' https://www.youtube.com https://
+0140: clients1.google.com https://cse.google.com https://www.google.co
+0180: m/; img-src 'self' https://data.iana.org https://www.iana.org ht
+01c0: tps://www.google.com https://www.googleapis.com https://clients1
+0200: .google.com https://*.gstatic.com;
+<= Recv header, 54 bytes (0x36)
+0000: strict-transport-security: max-age=48211200; preload
+<= Recv header, 11 bytes (0xb)
+0000: age: 1848
+<= Recv header, 22 bytes (0x16)
+0000: cf-cache-status: HIT
+<= Recv header, 30 bytes (0x1e)
+0000: cf-ray: a62e85758a88e2a6-GIG
+<= Recv header, 30 bytes (0x1e)
+0000: alt-svc: h3=":443"; ma=86400
+<= Recv header, 2 bytes (0x2)
+0000: 
+<= Recv SSL data, 5 bytes (0x5)
+0000: ....j
+<= Recv SSL data, 1 bytes (0x1)
+0000: .
+<= Recv data, 1360 bytes (0x550)
+0000: .<!doctype html>.<html>.<head>..<title>Internet Assigned Numbers
+0040:  Authority</title>...<meta charset="utf-8" />..<meta http-equiv=
+0080: "Content-type" content="text/html; charset=utf-8" />..<meta name
+00c0: ="viewport" content="width=device-width, initial-scale=1" />... 
+0100:    <link rel="stylesheet" href="/static/css/iana_website.68dd615
+0140: b61e5.css"/>.    <link rel="shortcut icon" type="image/ico" href
+0180: ="/static/img/bookmark_icon.e14a2530b3e9.ico"/>.    <script type
+01c0: ="text/javascript" src="/static/js/jquery.a8e7cabd4d49.js"></scr
+0200: ipt>.    <script type="text/javascript" src="/static/js/dtable.4
+0240: 6ee921d4414.js" defer></script>.    <script type="text/javascrip
+0280: t" src="/static/js/relative-time.afe302b05f0d.js" defer></script
+02c0: >....<link rel="canonical" href="https://iana.org/"/>.<script>. 
+0300:  (function() {.    var cx = '010470622406686203020:boq_dnseony';
+0340: .    var gcse = document.createElement('script');.    gcse.type 
+0380: = 'text/javascript';.    gcse.async = true;.    gcse.src = 'http
+03c0: s://cse.google.com/cse.js?cx=' + cx;.    var s = document.getEle
+0400: mentsByTagName('script')[0];.    s.parentNode.insertBefore(gcse,
+0440:  s);.  })();.</script>..</head>..<body>..    <div class="homepag
+0480: e">.    <header>.        <h1><span>Internet Assigned Numbers Aut
+04c0: hority</span></h1>.        <div id="intro">.            <p>The g
+0500: lobal coordination of the DNS Root, IP addressing,.            a
+0540: nd other Interne
+<= Recv SSL data, 5 bytes (0x5)
+0000: ....j
+<= Recv SSL data, 1 bytes (0x1)
+0000: .
+<= Recv data, 1369 bytes (0x559)
+0000: t protocol resources is performed as the.            Internet As
+0040: signed Numbers Authority (IANA) functions..            <a href="
+0080: /about" class="avoid-break">Learn more.</a></p>.        </div>. 
+00c0:    </header>..    <div id="main">..    <div id="home-functions">
+0100: .        <div id="home-panels">.            <div id="home-panel-
+0140: domains" class="home-panel">.                <h2><a href="/domai
+0180: ns">Domain Names</a></h2>.                <p>Management of the D
+01c0: NS Root Zone (assignments of ccTLDs and gTLDs) along with other 
+0200: functions such as the .int and .arpa zones.</p>.                
+0240: <ul>.                    <li><a href="/domains/root">Root Zone M
+0280: anagement</a></li>.                    <li><a href="/domains/roo
+02c0: t/db">Database of Top Level Domains</a></li>.                   
+0300:  <li><a href="/domains/int">.int Registry</a></li>.             
+0340:        <li><a href="/domains/arpa">.arpa Registry</a></li>.     
+0380:                <li><a href="/domains/idn-tables">IDN Practices R
+03c0: epository</a></li>.                </ul>.                </div>.
+0400:             <div id="home-panel-numbers" class="home-panel">.   
+0440:              <h2><a href="/numbers">Number Resources</a></h2>.  
+0480:               <p>Coordination of the global IP and AS number spa
+04c0: ces, such as allocations made to Regional Internet Registries.</
+0500: p>.                <ul>.                    <li><a href="/number
+0540: s">IP Addresses &amp; AS 
+<= Recv SSL data, 5 bytes (0x5)
+0000: ....j
+<= Recv SSL data, 1 bytes (0x1)
+0000: .
+<= Recv data, 1369 bytes (0x559)
+0000: Numbers</a></li>.                    <li><a href="/help/abuse">N
+0040: etwork abuse information</a></li>.                </ul>.        
+0080:     </div>.            <div id="home-panel-protocols" class="hom
+00c0: e-panel">.                <h2><a href="/protocols">Protocol Assi
+0100: gnments</a></h2>.                <p>The central repository for p
+0140: rotocol name and number registries used in many Internet protoco
+0180: ls.</p>.                <ul>.                    <li><a href="/p
+01c0: rotocols">Protocol Registries</a></li>.                    <li><
+0200: a href="/protocols/apply">Apply for an assignment</a></li>.     
+0240:                <li><a href="/time-zones">Time Zone Database</a><
+0280: /li>.                </ul>.            </div>.        </div>..  
+02c0:       <div id="home-panel-search">.            <gcse:search></gc
+0300: se:search>.        </div>..    </div>.    </div>..    <footer>. 
+0340:    <div id="footer">.        <table class="navigation">.        
+0380:     <tr>.                <td class="section"><a href="/domains">
+03c0: Domain&nbsp;Names</a></td>.                <td class="subsection
+0400: ">.                    <ul>.                        <li><a href=
+0440: "/domains/root">Root Zone Registry</a></li>.                    
+0480:     <li><a href="/domains/int">.INT Registry</a></li>.          
+04c0:               <li><a href="/domains/arpa">.ARPA Registry</a></li
+0500: >.                        <li><a href="/domains/idn-tables">IDN 
+0540: Repository</a></li>.     
+<= Recv SSL data, 5 bytes (0x5)
+0000: ....j
+<= Recv SSL data, 1 bytes (0x1)
+0000: .
+<= Recv data, 1369 bytes (0x559)
+0000:                </ul>.                </td>.            </tr>.   
+0040:          <tr>.                <td class="section"><a href="/numb
+0080: ers">Number&nbsp;Resources</a></td>.                <td class="s
+00c0: ubsection">.                    <ul>.                        <li
+0100: ><a href="/numbers/registries">Number Registries</a></li>.      
+0140:                   <li><a href="/numbers/allocations/">RIR Alloca
+0180: tion Data</a></li>.                        <li><a href="/help/ab
+01c0: use">Abuse Information</a></li>.                    </ul>.      
+0200:           </td>.            </tr>.            <tr>.             
+0240:    <td class="section"><a href="/protocols">Protocols</a></td>. 
+0280:                <td class="subsection">.                    <ul>.
+02c0:                         <li><a href="/protocols">Protocol Regist
+0300: ries</a></li>.                        <li><a href="/time-zones">
+0340: Time Zone Database</a></li>.                    </ul>.          
+0380:       </td>.            </tr>.            <tr>.                <
+03c0: td class="section"><a href="/about">About&nbsp;Us</a></td>.     
+0400:            <td class="subsection">.                    <ul>.    
+0440:                     <li><a href="/news">News</a></li>.          
+0480:               <li><a href="/performance">Performance</a></li>.  
+04c0:                       <li><a href="/about/organization">The Orga
+0500: nization</a></li>.                        <li><a href="/archive"
+0540: >Archive</a></li>.       
+<= Recv SSL data, 5 bytes (0x5)
+0000: ....#
+<= Recv SSL data, 1 bytes (0x1)
+0000: .
+<= Recv data, 786 bytes (0x312)
+0000:                  <li><a href="/contact">Contact Us</a></li>.    
+0040:                 </ul>.                </td>.            </tr>.  
+0080:       </table>.        <div id="custodian">.            <p>The I
+00c0: ANA functions coordinate the Internet...s globally unique identi
+0100: fiers, and.                are provided by <a href="https://pti.
+0140: icann.org">Public Technical Identifiers</a>, an affiliate of.   
+0180:              <a href="https://www.icann.org/">ICANN</a>.</p>.   
+01c0:      </div>.        <div id="legalnotice">.            <ul>.    
+0200:             <li><a href="https://www.icann.org/privacy/policy">P
+0240: rivacy Policy</a></li>.                <li><a href="https://www.
+0280: icann.org/privacy/tos">Terms of Service</a></li>.               
+02c0:  .            </ul>.        </div>.    </div>.</footer>..</div>.
+0300: .</body>..</html>.
+<= Recv SSL data, 5 bytes (0x5)
+0000: .....
+<= Recv SSL data, 1 bytes (0x1)
+0000: .
+<= Recv data, 0 bytes (0x0)
+* Connection #1 to host www.iana.org:443 left intact

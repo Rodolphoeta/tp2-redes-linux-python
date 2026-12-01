@@ -1,0 +1,39 @@
+* Host iana.org:80 was resolved.
+* IPv6: 2001:500:88:200::8
+* IPv4: 192.0.43.8
+*   Trying [2001:500:88:200::8]:80...
+* Immediate connect fail for 2001:500:88:200::8: A rede está fora de alcance
+*   Trying 192.0.43.8:80...
+* Established connection to iana.org (192.0.43.8 port 80) from 192.168.244.129 port 55856 
+* using HTTP/1.x
+=> Send header, 72 bytes (0x48)
+0000: GET / HTTP/1.1
+0010: Host: iana.org
+0020: User-Agent: curl/8.18.0
+0039: Accept: */*
+0046: 
+* Request completely sent off
+<= Recv header, 32 bytes (0x20)
+0000: HTTP/1.1 301 Moved Permanently
+<= Recv header, 37 bytes (0x25)
+0000: Date: Tue, 01 Dec 2026 02:04:28 GMT
+<= Recv header, 16 bytes (0x10)
+0000: Server: Apache
+<= Recv header, 33 bytes (0x21)
+0000: Location: https://www.iana.org/
+<= Recv header, 31 bytes (0x1f)
+0000: Cache-Control: max-age=345600
+<= Recv header, 40 bytes (0x28)
+0000: Expires: Sat, 05 Dec 2026 02:04:28 GMT
+<= Recv header, 21 bytes (0x15)
+0000: Content-Length: 229
+<= Recv header, 45 bytes (0x2d)
+0000: Content-Type: text/html; charset=iso-8859-1
+<= Recv header, 2 bytes (0x2)
+0000: 
+<= Recv data, 229 bytes (0xe5)
+0000: <!DOCTYPE HTML PUBLIC "-//IETF//DTD HTML 2.0//EN">.<html><head>.
+0040: <title>301 Moved Permanently</title>.</head><body>.<h1>Moved Per
+0080: manently</h1>.<p>The document has moved <a href="https://www.ian
+00c0: a.org/">here</a>.</p>.</body></html>.
+* Connection #0 to host iana.org:80 left intact
